@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="description" content="Page d'inscription sur le site SmartGaz">
+  <title>SmartGaz - Inscrivez-vous </title>
+  <link rel="stylesheet" href="inscription.css">
+  <link rel="stylesheet" href="style.css">
+  
+</head>
+<body>
+
+<div class="container">
+  
+  <!-- FORMULAIRE INSCRIPTION -->
+  <div class="card">
+    <div class="logo">
+      <a href="#" class="logo" aria-label="SmartGaz accueil">
+        <div class="logo-icon">
+          <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <path d="M12 2C8 6 6 9 6 12a6 6 0 0012 0c0-3-2-6-6-10z" fill="#fff"/>
+            <path d="M10 14c0 1.1.9 2 2 2s2-.9 2-2c0-1.1-1-2.5-2-4-1 1.5-2 2.9-2 4z" fill="#f4c842"/>
+          </svg>
+        </div>
+        <span class="logo-text"><span class="smart">Smart</span><span class="gaz">Gaz</span></span>
+      </a>
+    
+    </div>
+    <h2 style="text-align: center;">Créer un compte</h2>
+    <p class="subtitle">Rejoignez SmartGaz pour commander du gaz facilement</p>
+
+    <form>
+      <div class="row">
+        <input type="text" placeholder="Nom" required>
+        <input type="text" placeholder="Prénom" required>
+      </div>
+
+      <input type="email" placeholder="Email" required>
+      <div class="phone">
+        <span>🇧🇯 +229</span>
+        <input type="tel" placeholder="Number" required>
+        
+      </div>
+
+      <input type="password" placeholder="Mot de passe" required>
+      <input type="password" placeholder="Confirmer le mot de passe" required>
+
+      <div class="radio-group">
+        <button type="button" class="active">Particulier</button>
+        <button type="button" class="active">Commerçant</button>
+      </div>
+
+      <button class="btn-primary"><span>S'inscrire</span></button>
+
+      <p class="footer-text">
+        Déjà un compte ? <a href="login.html">Se connecter</a>
+      </p>
+    </form>
+  </div>
+
+  
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
